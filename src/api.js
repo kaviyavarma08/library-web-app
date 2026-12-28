@@ -1,4 +1,4 @@
-const BASE = 'http://localhost:8080/api'
+const BASE = 'library-service-production-623b2996.up.railway.app/api'
 
 export const getUser = () => JSON.parse(localStorage.getItem('user') || 'null')
 
