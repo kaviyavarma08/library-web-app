@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250" role="img" aria-labelledby="title">
+  <title id="title">Illustration of colorful books</title>
+  <rect width="420" height="250" rx="20" fill="#edf4ef"/>
+  <circle cx="336" cy="58" r="28" fill="#f3d9a5"/>
+  <path d="M63 202h296v15H63z" fill="#926849"/>
+  <path d="M90 105h68v97H90z" fill="#32715a"/>
+  <path d="M103 118h43m-43 13h31m-31 55h43" stroke="#e9d8ae" stroke-width="5" stroke-linecap="round"/>
+  <path d="M166 78h77v124h-77z" fill="#c17d54"/>
+  <path d="M181 94h47m-47 15h34m-34 75h47" stroke="#fff1d7" stroke-width="5" stroke-linecap="round"/>
+  <path d="M251 119h65v83h-65z" fill="#547d9b"/>
+  <path d="M263 132h39m-39 14h27m-27 42h39" stroke="#e4ecd9" stroke-width="5" stroke-linecap="round"/>
+  <path d="M321 141h27v61h-27z" fill="#d2a44e"/>
+  <path d="M327 153h15m-15 12h15m-15 25h15" stroke="#fff1d7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M79 204h281" stroke="#6b4c35" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="title">
+  <title id="title">Reader enjoying a book beside a library shelf</title>
+  <rect width="640" height="440" rx="28" fill="#e7f2e9"/>
+  <circle cx="500" cy="90" r="52" fill="#f3d9a5"/>
+  <path d="M75 332h490v18H75z" fill="#8d6545"/>
+  <path d="M98 142h18v190H98zm202 0h18v190h-18zm202 0h18v190h-18z" fill="#956d4c"/>
+  <path d="M112 149h380v14H112zM112 235h380v14H112z" fill="#ad815c"/>
+  <path d="M128 162h29v68h-29zm39-8h32v76h-32zm43 15h25v61h-25zm36-13h34v74h-34z" fill="#32715a"/>
+  <path d="M332 166h31v64h-31zm42-12h25v76h-25zm35 8h33v68h-33zm43-5h28v73h-28z" fill="#c17d54"/>
+  <path d="M129 250h34v78h-34zm43-9h27v87h-27zm37 11h34v76h-34zm44-6h34v82h-34z" fill="#d2a44e"/>
+  <path d="M334 250h27v78h-27zm37-8h34v86h-34zm44 12h26v74h-26zm36-7h32v81h-32z" fill="#547d9b"/>
+  <path d="M230 338c8-57 43-91 91-91 51 0 88 34 96 91" fill="#d18e67"/>
+  <circle cx="321" cy="201" r="38" fill="#b97956"/>
+  <path d="M283 202c0-31 16-52 42-52 28 0 43 23 37 52-12-11-25-20-42-21-9 10-22 17-37 21z" fill="#344b42"/>
+  <path d="M278 265c24-22 68-22 91 0l17 72H260z" fill="#256c54"/>
+  <path d="M285 278h91v55h-91z" fill="#fff9e9"/>
+  <path d="M330 278v55m-34-39h25m18 0h24m-67 13h25m18 0h24" stroke="#c49d5b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M505 291c0-21 17-38 38-38 21 0 38 17 38 38v40h-76z" fill="#39745b"/>
+  <path d="M492 333h103v11H492z" fill="#8d6545"/>
+  <path d="M531 254c-2-26 7-45 19-58 17 19 24 37 16 58" fill="#76a779"/>
+  <path d="M529 278c-22-17-25-34-17-49 20 7 31 21 32 41m6 1c6-22 20-32 37-33 0 20-11 34-32 42" fill="#4a8a62"/>
+</svg>
